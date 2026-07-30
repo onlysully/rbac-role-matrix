@@ -1,0 +1,210 @@
+{
+  "org": "Acme Corp (Fictional — 200-person retail operations)",
+  "version": "1.0",
+  "last_updated": "2025-07-15",
+  "roles": [
+    {
+      "name": "Finance-AP-Clerk",
+      "department": "Finance",
+      "description": "Accounts payable data entry and invoice processing",
+      "risk_level": "MEDIUM",
+      "approval_required": "Finance Manager",
+      "review_cadence": "Semi-Annual",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.Invoice.Create",
+        "ERP.Invoice.View",
+        "ERP.Vendor.View",
+        "Finance.Reports.View"
+      ]
+    },
+    {
+      "name": "Finance-AP-Supervisor",
+      "department": "Finance",
+      "description": "Approves vendor invoices and manages AP team",
+      "risk_level": "HIGH",
+      "approval_required": "Finance Director + IT Security",
+      "review_cadence": "Quarterly",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.Invoice.Create",
+        "ERP.Invoice.View",
+        "ERP.Invoice.Approve",
+        "ERP.Vendor.View",
+        "ERP.Vendor.Create",
+        "Finance.Reports.View",
+        "Finance.Reports.Export"
+      ]
+    },
+    {
+      "name": "Finance-GL-Accountant",
+      "department": "Finance",
+      "description": "General ledger journal entry and reconciliation",
+      "risk_level": "HIGH",
+      "approval_required": "Finance Manager",
+      "review_cadence": "Quarterly",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.Journal.Create",
+        "ERP.Journal.View",
+        "ERP.Journal.Post",
+        "Finance.Reports.View",
+        "Finance.Reports.Export"
+      ]
+    },
+    {
+      "name": "Finance-Manager",
+      "department": "Finance",
+      "description": "Finance team lead with reporting and budget oversight",
+      "risk_level": "HIGH",
+      "approval_required": "CFO + IT Security",
+      "review_cadence": "Quarterly",
+      "max_duration": "Employment duration",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.Invoice.Approve",
+        "ERP.Journal.View",
+        "ERP.Budget.View",
+        "ERP.Budget.Edit",
+        "ERP.Vendor.View",
+        "Finance.Reports.View",
+        "Finance.Reports.Export",
+        "Finance.Reports.Admin"
+      ]
+    },
+    {
+      "name": "HR-Coordinator",
+      "department": "Human Resources",
+      "description": "Employee data entry, onboarding, and HR records management",
+      "risk_level": "HIGH",
+      "approval_required": "HR Director",
+      "review_cadence": "Semi-Annual",
+      "justification_required": "Yes",
+      "permissions": [
+        "HR.Employee.Create",
+        "HR.Employee.View",
+        "HR.Employee.Edit",
+        "HR.Payroll.View",
+        "HR.Benefits.View"
+      ]
+    },
+    {
+      "name": "HR-Payroll-Specialist",
+      "department": "Human Resources",
+      "description": "Payroll processing and disbursement",
+      "risk_level": "CRITICAL",
+      "approval_required": "HR Director + CFO + IT Security",
+      "review_cadence": "Quarterly",
+      "max_duration": "Employment duration",
+      "justification_required": "Yes",
+      "permissions": [
+        "HR.Employee.View",
+        "HR.Payroll.View",
+        "HR.Payroll.Edit",
+        "HR.Payroll.Approve",
+        "Finance.Disbursement.Initiate"
+      ]
+    },
+    {
+      "name": "IT-HelpDesk-T1",
+      "department": "Information Technology",
+      "description": "Tier 1 support — password resets, basic account management",
+      "risk_level": "LOW",
+      "approval_required": "IT Manager",
+      "review_cadence": "Annual",
+      "justification_required": "No",
+      "permissions": [
+        "AD.User.PasswordReset",
+        "AD.User.View",
+        "AD.Account.Unlock",
+        "Helpdesk.Ticket.Create",
+        "Helpdesk.Ticket.View",
+        "Helpdesk.Ticket.Edit"
+      ]
+    },
+    {
+      "name": "IT-SysAdmin",
+      "department": "Information Technology",
+      "description": "Server and infrastructure administration",
+      "risk_level": "CRITICAL",
+      "approval_required": "IT Director + CISO",
+      "review_cadence": "Quarterly",
+      "max_duration": "Employment duration",
+      "justification_required": "Yes",
+      "permissions": [
+        "AD.User.View",
+        "AD.User.Edit",
+        "AD.Group.Manage",
+        "AD.Domain.Admin",
+        "Server.Config.Edit",
+        "Server.OS.Admin",
+        "Firewall.Rules.Edit",
+        "Network.Config.View"
+      ]
+    },
+    {
+      "name": "IT-Security-Analyst",
+      "department": "Information Technology",
+      "description": "Security monitoring, incident response, and compliance",
+      "risk_level": "HIGH",
+      "approval_required": "CISO",
+      "review_cadence": "Quarterly",
+      "justification_required": "Yes",
+      "permissions": [
+        "AD.User.View",
+        "AD.AuditLog.View",
+        "SIEM.Alerts.View",
+        "SIEM.Alerts.Manage",
+        "Security.Reports.View",
+        "Security.Reports.Export",
+        "Firewall.Rules.View",
+        "Network.Config.View"
+      ]
+    },
+    {
+      "name": "Ops-Analyst",
+      "department": "Operations",
+      "description": "Operational data review and reporting",
+      "risk_level": "LOW",
+      "approval_required": "Ops Manager",
+      "review_cadence": "Annual",
+      "justification_required": "No",
+      "permissions": [
+        "Ops.Reports.View",
+        "Ops.Data.View",
+        "Finance.Reports.View"
+      ]
+    },
+    {
+      "name": "Purchasing-Agent",
+      "department": "Procurement",
+      "description": "Creates and submits purchase orders",
+      "risk_level": "MEDIUM",
+      "approval_required": "Procurement Manager",
+      "review_cadence": "Semi-Annual",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.PO.Create",
+        "ERP.PO.View",
+        "ERP.Vendor.View"
+      ]
+    },
+    {
+      "name": "Procurement-Manager",
+      "department": "Procurement",
+      "description": "Approves purchase orders and manages vendor relationships",
+      "risk_level": "HIGH",
+      "approval_required": "CFO + IT Security",
+      "review_cadence": "Quarterly",
+      "justification_required": "Yes",
+      "permissions": [
+        "ERP.PO.Create",
+        "ERP.PO.View",
+        "ERP.PO.Approve",
+        "ERP.Vendor.View",
+        "ERP.Vendor.Create",
+        "ERP.Vendor.Edit"
+      ]
+    }
+  ]
+}

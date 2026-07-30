@@ -1,0 +1,13 @@
+Role,Department,Description,Risk Level,AD.Account.Unlock,AD.AuditLog.View,AD.Domain.Admin,AD.Group.Manage,AD.User.Edit,AD.User.PasswordReset,AD.User.View,ERP.Budget.Edit,ERP.Budget.View,ERP.Invoice.Approve,ERP.Invoice.Create,ERP.Invoice.View,ERP.Journal.Create,ERP.Journal.Post,ERP.Journal.View,ERP.PO.Approve,ERP.PO.Create,ERP.PO.View,ERP.Vendor.Create,ERP.Vendor.Edit,ERP.Vendor.View,Finance.Disbursement.Initiate,Finance.Reports.Admin,Finance.Reports.Export,Finance.Reports.View,Firewall.Rules.Edit,Firewall.Rules.View,HR.Benefits.View,HR.Employee.Create,HR.Employee.Edit,HR.Employee.View,HR.Payroll.Approve,HR.Payroll.Edit,HR.Payroll.View,Helpdesk.Ticket.Create,Helpdesk.Ticket.Edit,Helpdesk.Ticket.View,Network.Config.View,Ops.Data.View,Ops.Reports.View,SIEM.Alerts.Manage,SIEM.Alerts.View,Security.Reports.Export,Security.Reports.View,Server.Config.Edit,Server.OS.Admin
+Finance-AP-Clerk,Finance,Accounts payable data entry and invoice processing,MEDIUM,,,,,,,,,,,✓,✓,,,,,,,,,✓,,,,✓,,,,,,,,,,,,,,,,,,,,,
+Finance-AP-Supervisor,Finance,Approves vendor invoices and manages AP team,HIGH,,,,,,,,,,✓,✓,✓,,,,,,,✓,,✓,,,✓,✓,,,,,,,,,,,,,,,,,,,,,
+Finance-GL-Accountant,Finance,General ledger journal entry and reconciliation,HIGH,,,,,,,,,,,,,✓,✓,✓,,,,,,,,,✓,✓,,,,,,,,,,,,,,,,,,,,,
+Finance-Manager,Finance,Finance team lead with reporting and budget oversight,HIGH,,,,,,,,✓,✓,✓,,,,,✓,,,,,,✓,,✓,✓,✓,,,,,,,,,,,,,,,,,,,,,
+HR-Coordinator,Human Resources,"Employee data entry, onboarding, and HR records management",HIGH,,,,,,,,,,,,,,,,,,,,,,,,,,,,✓,✓,✓,✓,,,✓,,,,,,,,,,,,
+HR-Payroll-Specialist,Human Resources,Payroll processing and disbursement,CRITICAL,,,,,,,,,,,,,,,,,,,,,,✓,,,,,,,,,✓,✓,✓,✓,,,,,,,,,,,,
+IT-HelpDesk-T1,Information Technology,"Tier 1 support — password resets, basic account management",LOW,✓,,,,,✓,✓,,,,,,,,,,,,,,,,,,,,,,,,,,,,✓,✓,✓,,,,,,,,,
+IT-SysAdmin,Information Technology,Server and infrastructure administration,CRITICAL,,,✓,✓,✓,,✓,,,,,,,,,,,,,,,,,,,✓,,,,,,,,,,,,✓,,,,,,,✓,✓
+IT-Security-Analyst,Information Technology,"Security monitoring, incident response, and compliance",HIGH,,✓,,,,,✓,,,,,,,,,,,,,,,,,,,,✓,,,,,,,,,,,✓,,,✓,✓,✓,✓,,
+Ops-Analyst,Operations,Operational data review and reporting,LOW,,,,,,,,,,,,,,,,,,,,,,,,,✓,,,,,,,,,,,,,,✓,✓,,,,,,
+Purchasing-Agent,Procurement,Creates and submits purchase orders,MEDIUM,,,,,,,,,,,,,,,,,✓,✓,,,✓,,,,,,,,,,,,,,,,,,,,,,,,,
+Procurement-Manager,Procurement,Approves purchase orders and manages vendor relationships,HIGH,,,,,,,,,,,,,,,,✓,✓,✓,✓,✓,✓,,,,,,,,,,,,,,,,,,,,,,,,,

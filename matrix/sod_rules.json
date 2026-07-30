@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "description": "Permission-level SoD conflict rules for cross-role conflict detection.",
+  "rules": [
+    {
+      "id": "SOD-001",
+      "description": "PO Create + PO Approve (procurement fraud)",
+      "permission_a": "ERP.PO.Create",
+      "permission_b": "ERP.PO.Approve",
+      "severity": "CRITICAL",
+      "rationale": "A user who can both create and approve purchase orders can authorize fraudulent procurement without a second control.",
+      "remediation": "Separate roles — Purchasing-Agent handles creation; Procurement-Manager handles approval only."
+    },
+    {
+      "id": "SOD-002",
+      "description": "Invoice Create + Invoice Approve (AP fraud)",
+      "permission_a": "ERP.Invoice.Create",
+      "permission_b": "ERP.Invoice.Approve",
+      "severity": "CRITICAL",
+      "rationale": "Combined invoice creation and approval allows payment of fictitious or inflated invoices.",
+      "remediation": "Finance-AP-Clerk creates invoices; Finance-AP-Supervisor or Finance-Manager approves."
+    },
+    {
+      "id": "SOD-003",
+      "description": "Payroll Edit + Disbursement Initiate (payroll fraud)",
+      "permission_a": "HR.Payroll.Edit",
+      "permission_b": "Finance.Disbursement.Initiate",
+      "severity": "CRITICAL",
+      "rationale": "A user who can edit payroll data and initiate disbursements can redirect funds to unauthorized accounts.",
+      "remediation": "HR-Payroll-Specialist edits payroll; Finance initiates disbursements as a separate role."
+    },
+    {
+      "id": "SOD-004",
+      "description": "AD Domain Admin + Security Audit Log View (oversight conflict)",
+      "permission_a": "AD.Domain.Admin",
+      "permission_b": "AD.AuditLog.View",
+      "severity": "HIGH",
+      "rationale": "Administrators who can also view audit logs can cover their tracks or selectively omit evidence.",
+      "remediation": "IT-SysAdmin holds domain admin; IT-Security-Analyst independently holds audit log access."
+    },
+    {
+      "id": "SOD-005",
+      "description": "Journal Post + Financial Report Admin (ledger manipulation)",
+      "permission_a": "ERP.Journal.Post",
+      "permission_b": "Finance.Reports.Admin",
+      "severity": "HIGH",
+      "rationale": "Users who post journal entries and administer reports can manipulate financials and conceal the changes.",
+      "remediation": "GL Accountant posts journals; Finance Manager holds reporting admin as a separate function."
+    },
+    {
+      "id": "SOD-006",
+      "description": "Vendor Create + Invoice Approve (vendor fraud)",
+      "permission_a": "ERP.Vendor.Create",
+      "permission_b": "ERP.Invoice.Approve",
+      "severity": "CRITICAL",
+      "rationale": "A user who creates vendors and approves their invoices can set up fictitious vendors and pay them.",
+      "remediation": "Separate vendor management and invoice approval into distinct role holders with dual approval."
+    }
+  ]
+}

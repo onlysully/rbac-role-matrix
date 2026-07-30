@@ -1,0 +1,13 @@
+Role,Department,Business Purpose,Risk Level,Approval Required,Review Cadence,Max Duration,Justification
+Finance-AP-Clerk,Finance,Accounts payable data entry and invoice processing,MEDIUM,Finance Manager,Semi-Annual,Permanent,Yes
+Finance-AP-Supervisor,Finance,Approves vendor invoices and manages AP team,HIGH,Finance Director + IT Security,Quarterly,Permanent,Yes
+Finance-GL-Accountant,Finance,General ledger journal entry and reconciliation,HIGH,Finance Manager,Quarterly,Permanent,Yes
+Finance-Manager,Finance,Finance team lead with reporting and budget oversight,HIGH,CFO + IT Security,Quarterly,Employment duration,Yes
+HR-Coordinator,Human Resources,"Employee data entry, onboarding, and HR records management",HIGH,HR Director,Semi-Annual,Permanent,Yes
+HR-Payroll-Specialist,Human Resources,Payroll processing and disbursement,CRITICAL,HR Director + CFO + IT Security,Quarterly,Employment duration,Yes
+IT-HelpDesk-T1,Information Technology,"Tier 1 support — password resets, basic account management",LOW,IT Manager,Annual,Permanent,No
+IT-SysAdmin,Information Technology,Server and infrastructure administration,CRITICAL,IT Director + CISO,Quarterly,Employment duration,Yes
+IT-Security-Analyst,Information Technology,"Security monitoring, incident response, and compliance",HIGH,CISO,Quarterly,Permanent,Yes
+Ops-Analyst,Operations,Operational data review and reporting,LOW,Ops Manager,Annual,Permanent,No
+Purchasing-Agent,Procurement,Creates and submits purchase orders,MEDIUM,Procurement Manager,Semi-Annual,Permanent,Yes
+Procurement-Manager,Procurement,Approves purchase orders and manages vendor relationships,HIGH,CFO + IT Security,Quarterly,Permanent,Yes
